@@ -1,0 +1,4021 @@
+{
+  "categories": [
+    {
+      "id": "ai-agents",
+      "label": "AI Agents & Automation",
+      "short": "AI Agents",
+      "icon": "⚙️",
+      "color": "#551029"
+    },
+    {
+      "id": "ai-assistants",
+      "label": "AI Assistants",
+      "short": "Ai Assistants",
+      "icon": "🤖",
+      "color": "#6c63ff"
+    },
+    {
+      "id": "ai-detection",
+      "label": "AI Detection",
+      "short": "AI Detection",
+      "icon": "🔍",
+      "color": "#ef4444"
+    },
+    {
+      "id": "ai-directories",
+      "label": "AI Directories",
+      "short": "Directories",
+      "icon": "🗂️",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "audio",
+      "label": "Audio & Music",
+      "short": "Audio",
+      "icon": "🎵",
+      "color": "#10b981"
+    },
+    {
+      "id": "career-&-jobs",
+      "label": "Career & Jobs",
+      "short": "Career & Jobs",
+      "icon": "🎯",
+      "color": "#14d011"
+    },
+    {
+      "id": "content",
+      "label": "Content Creation",
+      "short": "Content",
+      "icon": "🎥",
+      "color": "#a855f7"
+    },
+    {
+      "id": "design",
+      "label": "Design & Creative",
+      "short": "Design",
+      "icon": "🎨",
+      "color": "#f97316"
+    },
+    {
+      "id": "design-resources",
+      "label": "Design Assets & Resources",
+      "short": "Assets",
+      "icon": "🗃️",
+      "color": "#c2410c",
+      "description": "Raw materials for designers: free PNG/vector/logo libraries, PSD mockups, fonts, LUTs, templates and cinematic stills for reference. Software you design WITH goes in Design; AI that generates the picture goes in Image Generation."
+    },
+    {
+      "id": "dev",
+      "label": "Developer & Code",
+      "short": "Dev Tools",
+      "icon": "💻",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "finance",
+      "label": "Finance & Quant",
+      "short": "Finance",
+      "icon": "📊",
+      "color": "#0f766e",
+      "description": "Quantitative-finance learning material and reference lists: option-pricing and numerical-methods courses, notebooks, curated quant library lists and primers. Not brokers, signals or get-rich-quick trading tools; those need a legitimacy review and a warning prefix."
+    },
+    {
+      "id": "fun",
+      "label": "Fun & Games",
+      "short": "Fun",
+      "icon": "🎮",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "image-gen",
+      "label": "Image Generation",
+      "short": "Image Gen",
+      "icon": "🖼️",
+      "color": "#ec4899"
+    },
+    {
+      "id": "india",
+      "label": "India Resources",
+      "short": "India",
+      "icon": "🇮🇳",
+      "color": "#ff9933"
+    },
+    {
+      "id": "study",
+      "label": "Learning & Education",
+      "short": "Education",
+      "icon": "🎓",
+      "color": "#84cc16"
+    },
+    {
+      "id": "streaming",
+      "label": "Movies & Streaming",
+      "short": "Streaming",
+      "icon": "🍿",
+      "color": "#e11d48"
+    },
+    {
+      "id": "public-knowledge",
+      "label": "News & Public Knowledge",
+      "short": "Public Knowledge",
+      "icon": "📰",
+      "color": "#0674db"
+    },
+    {
+      "id": "osint",
+      "label": "OSINT & Recon",
+      "short": "OSINT",
+      "icon": "🕵️",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "other",
+      "label": "Other & Unsorted",
+      "short": "Other",
+      "icon": "🧩",
+      "color": "#94a3b8",
+      "description": "Holding area for entries that are real and worth keeping but do not fit any category. Review it regularly: when three or more similar entries pile up, promote them into a new category."
+    },
+    {
+      "id": "self-improvement",
+      "label": "Productivity & Self-Improvement",
+      "short": "Self-Improvement",
+      "icon": "🧠",
+      "color": "#14b8a6",
+      "description": "Tools for focus, thinking and personal systems: mental-model libraries, study/focus timers, note-system templates, fitness and wellbeing programmes. If the goal is learning a subject, use Learning & Education."
+    },
+    {
+      "id": "prompt",
+      "label": "Prompt Engineering",
+      "short": "Prompt Engineering",
+      "icon": "💡",
+      "color": "#e21296"
+    },
+    {
+      "id": "research",
+      "label": "Research & Knowledge",
+      "short": "Research",
+      "icon": "📚",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "security",
+      "label": "Security & Privacy",
+      "short": "Security",
+      "icon": "🔐",
+      "color": "#64748b"
+    },
+    {
+      "id": "seo-analytics",
+      "label": "SEO & Analytics",
+      "short": "SEO",
+      "icon": "📈",
+      "color": "#16a34a"
+    },
+    {
+      "id": "shopping",
+      "label": "Shopping & Marketplaces",
+      "short": "Shopping",
+      "icon": "🛒",
+      "color": "#a16207",
+      "description": "Stores, marketplaces and buying aids: bookstores, price comparison and shopping assistants. Entries must be real merchants or buying tools; shared-account resellers need a warning prefix."
+    },
+    {
+      "id": "social",
+      "label": "Social & Chat",
+      "short": "Social",
+      "icon": "💬",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "utilities",
+      "label": "Utilities & File Tools",
+      "short": "Utilities",
+      "icon": "🔧",
+      "color": "#0284c7"
+    },
+    {
+      "id": "video-gen",
+      "label": "Video Generation",
+      "short": "Video Gen",
+      "icon": "🎬",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "website-builders",
+      "label": "Website Builders & Hosting",
+      "short": "Website Builders",
+      "icon": "🌐",
+      "color": "#d8db14"
+    },
+    {
+      "id": "writing",
+      "label": "Writing & AI Tools",
+      "short": "Writing",
+      "icon": "✍️",
+      "color": "#06b6d4"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Claude",
+      "description": "Anthropic's AI — research, coding, writing & analysis",
+      "url": "https://claude.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "free"
+      ]
+    },
+    {
+      "name": "Perplexity AI",
+      "description": "AI-powered search with cited real-time answers",
+      "url": "https://perplexity.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "research"
+      ],
+      "categories": [
+        "ai-assistants",
+        "research"
+      ]
+    },
+    {
+      "name": "Grok",
+      "description": "xAI's chatbot integrated with X (Twitter)",
+      "url": "https://grok.com",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot"
+      ]
+    },
+    {
+      "name": "Kimi",
+      "description": "Long-context AI assistant by Moonshot AI",
+      "url": "https://www.kimi.com/en",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot"
+      ]
+    },
+    {
+      "name": "Sarvam AI",
+      "description": "Indian-language focused AI assistant",
+      "url": "https://www.sarvam.ai",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "india",
+        "free"
+      ],
+      "categories": [
+        "ai-assistants",
+        "india"
+      ]
+    },
+    {
+      "name": "Character AI",
+      "description": "Chat, roleplay, and build custom AI characters and personas — immersive creative storytelling and interactive fiction platform",
+      "url": "https://character.ai/",
+      "category": "social",
+      "tags": [
+        "ai",
+        "chatbot",
+        "fun"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "description": "Google multimodal AI assistant",
+      "url": "https://gemini.google.com",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "free"
+      ]
+    },
+    {
+      "name": "HSuper Tools",
+      "description": "Curated directory of AI tools",
+      "url": "https://hsuper.tools",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "directory",
+        "free"
+      ]
+    },
+    {
+      "name": "AIGC21",
+      "description": "AI-generated content tools collection",
+      "url": "https://aigc21.com/#term-7",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "directory",
+        "free"
+      ]
+    },
+    {
+      "name": "10015.io",
+      "description": "All-in-one AI toolbox with 100+ utilities",
+      "url": "https://10015.io/",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "directory",
+        "dev",
+        "free"
+      ],
+      "categories": [
+        "ai-directories",
+        "utilities"
+      ]
+    },
+    {
+      "name": "SEO Studio",
+      "description": "Suite of AI-powered SEO tools — keyword research, meta-tag generators, SERP analysis, and on-page optimisation utilities for marketers and content creators",
+      "url": "https://seostudio.tools/",
+      "category": "seo-analytics",
+      "tags": [
+        "ai",
+        "content"
+      ],
+      "categories": [
+        "seo-analytics",
+        "content"
+      ]
+    },
+    {
+      "name": "LMArena",
+      "description": "Compare and benchmark multiple LLMs",
+      "url": "https://lmarena.ai",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "directory",
+        "free"
+      ]
+    },
+    {
+      "name": "Open Directory",
+      "description": "Browser-based tool to search publicly accessible open directory indexes on the web using custom search operators — no AI, pure utility",
+      "url": "https://ewasion.github.io/opendirectory-finder/",
+      "category": "utilities",
+      "tags": [
+        "directory",
+        "free"
+      ],
+      "categories": [
+        "utilities",
+        "research"
+      ]
+    },
+    {
+      "name": "Seedream 4.0",
+      "description": "High-quality AI image generation model by ByteDance",
+      "url": "https://seed.bytedance.com/en/seedream4_0",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "Leonardo AI",
+      "description": "AI image generation with fine-tuned models",
+      "url": "https://leonardo.ai",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "Grok Imagine",
+      "description": "Image generation via Grok",
+      "url": "https://grok.com/imagine",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "GetIMG Realtime",
+      "description": "Real-time AI image generation in browser",
+      "url": "https://getimg.ai/realtime",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "image",
+        "free"
+      ]
+    },
+    {
+      "name": "Clipdrop",
+      "description": "AI image editing suite by Stability AI",
+      "url": "https://clipdrop.co/",
+      "category": "utilities",
+      "tags": [
+        "ai",
+        "creative",
+        "image",
+        "design"
+      ],
+      "categories": [
+        "utilities",
+        "design"
+      ]
+    },
+    {
+      "name": "Pixelcut",
+      "description": "AI image editor with magic object remover",
+      "url": "https://www.pixelcut.ai/",
+      "category": "utilities",
+      "tags": [
+        "ai",
+        "creative",
+        "image",
+        "free"
+      ],
+      "categories": [
+        "utilities",
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Adobe BG Remover",
+      "description": "Remove image backgrounds instantly for free",
+      "url": "https://express.adobe.com/tools/remove-background/",
+      "category": "utilities",
+      "tags": [
+        "ai",
+        "creative",
+        "image",
+        "free"
+      ]
+    },
+    {
+      "name": "LogoDiffusion",
+      "description": "AI-powered logo generator",
+      "url": "https://logodiffusion.com",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "image",
+        "design"
+      ],
+      "categories": [
+        "image-gen",
+        "design"
+      ]
+    },
+    {
+      "name": "Seedance 1.0",
+      "description": "AI video generation model by ByteDance",
+      "url": "https://seed.bytedance.com/en/seedance",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "Higgsfield Soul",
+      "description": "AI video generation with cinematic effects",
+      "url": "https://higgsfield.ai/soul",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "Runway AI",
+      "description": "Text or image to edited and animated visual content",
+      "url": "https://runwayml.com",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video",
+        "design"
+      ],
+      "categories": [
+        "video-gen",
+        "design",
+        "content"
+      ]
+    },
+    {
+      "name": "SoraAI",
+      "description": "UNOFFICIAL: Independent third-party AI video/image platform that resells access to several models (reports mention Sora 2, Veo 3.1 and Kling) on a credit system with no refunds. Not affiliated with OpenAI, whose own Sora app and API were discontinued in 2026. May have rebranded to Soam — verify before paying.",
+      "url": "https://www.soraai.onl",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "Pollo AI",
+      "description": "AI video generation platform",
+      "url": "https://pollo.ai",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "HailuoAI",
+      "description": "AI video generation by MiniMax",
+      "url": "https://hailuoai.video",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "Luma Dream Machine",
+      "description": "High-quality text-to-video by Luma AI",
+      "url": "https://lumalabs.ai/dream-machine",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video",
+        "design"
+      ],
+      "categories": [
+        "video-gen",
+        "design"
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "description": "Industry-leading AI voice cloning and TTS",
+      "url": "https://elevenlabs.io",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "creative"
+      ],
+      "categories": [
+        "audio",
+        "content"
+      ]
+    },
+    {
+      "name": "Uberduck",
+      "description": "AI voices and rap vocal generation",
+      "url": "https://www.uberduck.ai",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "Adobe Podcast",
+      "description": "AI audio enhancer that removes noise and sharpens clarity",
+      "url": "https://podcast.adobe.com/",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "creative"
+      ],
+      "categories": [
+        "audio",
+        "content"
+      ]
+    },
+    {
+      "name": "Image to Music",
+      "description": "Generate music from an uploaded image",
+      "url": "https://huggingface.co/spaces/fffiloni/image-to-music-v2",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "creative",
+        "free"
+      ]
+    },
+    {
+      "name": "ZapSplat",
+      "description": "Free SFX and music pack downloads",
+      "url": "https://www.zapsplat.com",
+      "category": "audio",
+      "tags": [
+        "free",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "SoundQ",
+      "description": "Professional sound effects library",
+      "url": "https://www.prosoundeffects.com/soundq",
+      "category": "audio",
+      "tags": [
+        "free",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "MyInstants",
+      "description": "Instant sound effects soundboard",
+      "url": "https://www.myinstants.com/",
+      "category": "fun",
+      "tags": [
+        "free",
+        "audio",
+        "fun"
+      ],
+      "categories": [
+        "fun",
+        "audio"
+      ]
+    },
+    {
+      "name": "Storyblocks",
+      "description": "Stock music, SFX and video subscription",
+      "url": "https://www.storyblocks.com",
+      "category": "audio",
+      "tags": [
+        "paid",
+        "audio",
+        "creative"
+      ],
+      "categories": [
+        "audio",
+        "content"
+      ]
+    },
+    {
+      "name": "Pixabay SFX",
+      "description": "Free sound effects, no attribution required",
+      "url": "https://pixabay.com/sound-effects/",
+      "category": "audio",
+      "tags": [
+        "free",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "Chosic",
+      "description": "Free royalty-free advertising and background music",
+      "url": "https://www.chosic.com/free-music/advertising/",
+      "category": "audio",
+      "tags": [
+        "free",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "Epidemic Sound",
+      "description": "Licensed music for creators subscription",
+      "url": "https://www.epidemicsound.com",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "IG Music Library",
+      "description": "Instagram background music collection",
+      "url": "https://creator-economy.notion.site/IG-Background-MusicLibrary-492fde9e1dc24f978608c66871789e44",
+      "category": "audio",
+      "tags": [
+        "free",
+        "audio",
+        "creative"
+      ]
+    },
+    {
+      "name": "Napkin AI",
+      "description": "Turn text into visual diagrams for research and PPT",
+      "url": "https://www.napkin.ai",
+      "category": "design",
+      "tags": [
+        "ai",
+        "creative",
+        "design",
+        "free"
+      ],
+      "categories": [
+        "design",
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "name": "Jitter",
+      "description": "Free animation templates for designers",
+      "url": "https://www.jitter.video",
+      "category": "design",
+      "tags": [
+        "free",
+        "creative",
+        "design",
+        "animation"
+      ],
+      "categories": [
+        "design",
+        "content"
+      ]
+    },
+    {
+      "name": "ShareAE",
+      "description": "Free After Effects project templates",
+      "url": "https://www.shareae.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "design"
+      ]
+    },
+    {
+      "name": "Mixkit",
+      "description": "Free stock video footage, music, sound effects, and motion graphic templates for video creators and content producers",
+      "url": "https://www.mixkit.co/",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "design",
+        "video"
+      ],
+      "categories": [
+        "design-resources",
+        "audio",
+        "content"
+      ]
+    },
+    {
+      "name": "FreeFaces",
+      "description": "Curated free font gallery",
+      "url": "https://www.freefaces.gallery",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "design"
+      ]
+    },
+    {
+      "name": "FreshLUTs",
+      "description": "Free color grading LUT packs for video",
+      "url": "https://www.freshluts.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "design"
+      ]
+    },
+    {
+      "name": "WorldVectorLogo",
+      "description": "Company and brand SVG logos free download",
+      "url": "https://worldvectorlogo.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "design"
+      ]
+    },
+    {
+      "name": "Luma Labs 3D",
+      "description": "AI-generated 3D objects and scenes",
+      "url": "https://lumalabs.ai",
+      "category": "design",
+      "tags": [
+        "ai",
+        "creative",
+        "design",
+        "3d"
+      ],
+      "categories": [
+        "design",
+        "video-gen"
+      ]
+    },
+    {
+      "name": "Google Earth Studio",
+      "description": "Cinematic 3D earth animations for free",
+      "url": "https://www.google.com/earth/studio/",
+      "category": "design",
+      "tags": [
+        "free",
+        "creative",
+        "design",
+        "3d"
+      ],
+      "categories": [
+        "design",
+        "research"
+      ]
+    },
+    {
+      "name": "Paper Animator",
+      "description": "Animate paper-style illustrations in seconds",
+      "url": "https://paperanimator.com",
+      "category": "design",
+      "tags": [
+        "free",
+        "creative",
+        "design",
+        "animation"
+      ]
+    },
+    {
+      "name": "AutoAE",
+      "description": "AI Motion Graphic Designer for viral animations",
+      "url": "https://autoae.online",
+      "category": "design",
+      "tags": [
+        "ai",
+        "creative",
+        "design",
+        "animation"
+      ]
+    },
+    {
+      "name": "Google Scholar",
+      "description": "Search academic papers, citations and authors",
+      "url": "https://scholar.google.com",
+      "category": "research",
+      "tags": [
+        "research",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "Semantic Scholar",
+      "description": "AI-powered academic paper search engine",
+      "url": "https://semantic.scholar.org",
+      "category": "research",
+      "tags": [
+        "research",
+        "free",
+        "ai"
+      ],
+      "categories": [
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "NotebookLM",
+      "description": "Upload notes to get podcasts, Q&A and summaries",
+      "url": "https://notebooklm.google",
+      "category": "research",
+      "tags": [
+        "ai",
+        "research",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "Mapify",
+      "description": "AI-powered mind-mapping tool — paste text, URLs, or PDFs and get an auto-generated visual knowledge map for research, study, and presentations",
+      "url": "https://mapify.so/",
+      "category": "research",
+      "tags": [
+        "ai",
+        "writing",
+        "mind-map",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study",
+        "writing"
+      ]
+    },
+    {
+      "name": "Wikipedia",
+      "description": "Free encyclopedia with 60M+ articles in 300+ languages",
+      "url": "https://www.wikipedia.org/",
+      "category": "research",
+      "tags": [
+        "research",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "Youlearn",
+      "description": "Turn learning materials into notes, quizzes and chat",
+      "url": "https://youlearn.ai",
+      "category": "study",
+      "tags": [
+        "ai",
+        "study",
+        "free"
+      ]
+    },
+    {
+      "name": "MyJotBot",
+      "description": "AI note-taking and writing assistant",
+      "url": "https://myjotbot.com",
+      "category": "writing",
+      "tags": [
+        "ai",
+        "writing",
+        "notes",
+        "study",
+        "free"
+      ],
+      "categories": [
+        "writing",
+        "study"
+      ]
+    },
+    {
+      "name": "Studyfetch",
+      "description": "AI-powered study tool with flashcards and notes",
+      "url": "https://www.studyfetch.com",
+      "category": "study",
+      "tags": [
+        "ai",
+        "study",
+        "free"
+      ]
+    },
+    {
+      "name": "GPTZero",
+      "description": "Detect AI-written text in documents",
+      "url": "https://gptzero.me",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "detection",
+        "free"
+      ]
+    },
+    {
+      "name": "Scribbr Detector",
+      "description": "AI content detector for academic writing",
+      "url": "https://www.scribbr.com/ai-detector/",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "detection"
+      ]
+    },
+    {
+      "name": "Undetectable AI",
+      "description": "Detect and humanize AI text dual-purpose tool",
+      "url": "https://undetectable.ai",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "detection",
+        "humanizer"
+      ]
+    },
+    {
+      "name": "Scribbr Plagiarism",
+      "description": "Plagiarism checker for academic writing — scans documents against billions of web pages and academic sources to detect copied or unoriginal content",
+      "url": "https://app.scribbr.com/plagiarism-checker",
+      "category": "ai-detection",
+      "tags": [
+        "study",
+        "plagiarism",
+        "academic"
+      ],
+      "categories": [
+        "ai-detection",
+        "study"
+      ]
+    },
+    {
+      "name": "PaperOwl",
+      "description": "Plagiarism checker for student work",
+      "url": "https://paperowl.com",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "detection",
+        "plagiarism"
+      ],
+      "categories": [
+        "ai-detection",
+        "study"
+      ]
+    },
+    {
+      "name": "HumanizeAI",
+      "description": "Rewrite AI-generated text to sound natural",
+      "url": "https://www.humanizeai.pro",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "writing",
+        "humanizer",
+        "free"
+      ]
+    },
+    {
+      "name": "QuillBot Humanizer",
+      "description": "Paraphrase and humanize AI content",
+      "url": "https://quillbot.com/ai-humanizer",
+      "category": "ai-detection",
+      "tags": [
+        "ai",
+        "writing",
+        "humanizer",
+        "free"
+      ],
+      "categories": [
+        "ai-detection",
+        "writing"
+      ]
+    },
+    {
+      "name": "RedactAI Review",
+      "description": "Free AI-powered LinkedIn profile review",
+      "url": "https://redactai.io/free-tools/linkedin-profile-review",
+      "category": "career-&-jobs",
+      "tags": [
+        "linkedin",
+        "ai",
+        "free"
+      ]
+    },
+    {
+      "name": "Self.so",
+      "description": "Convert your LinkedIn PDF into a personal website",
+      "url": "https://self.so/",
+      "category": "career-&-jobs",
+      "tags": [
+        "linkedin",
+        "dev"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "description": "World's largest code hosting and version control platform",
+      "url": "https://github.com/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "free"
+      ]
+    },
+    {
+      "name": "UIthub",
+      "description": "Fetch full GitHub repo context for AI code analysis",
+      "url": "https://uithub.com",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "ai",
+        "free"
+      ]
+    },
+    {
+      "name": "GitMVP",
+      "description": "Generate AI prompts from a GitHub repo",
+      "url": "https://gitmvp.com",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "ai",
+        "free"
+      ]
+    },
+    {
+      "name": "Blackbox AI",
+      "description": "AI-powered code assistant with chat and autocomplete",
+      "url": "https://www.blackbox.ai",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "code"
+      ]
+    },
+    {
+      "name": "Enggroom",
+      "description": "Free engineering project resources and ideas",
+      "url": "https://www.enggroom.com",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "free"
+      ],
+      "categories": [
+        "dev",
+        "study"
+      ]
+    },
+    {
+      "name": "Captions AI",
+      "description": "AI script writer, auto captions, video editing app",
+      "url": "https://www.captions.ai/",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "content",
+        "creative",
+        "video"
+      ],
+      "categories": [
+        "video-gen",
+        "content"
+      ]
+    },
+    {
+      "name": "Hootsuite Captions",
+      "description": "AI social media caption generator",
+      "url": "https://www.hootsuite.com/social-media-tools/ai-caption-generator-social-media",
+      "category": "content",
+      "tags": [
+        "content",
+        "social",
+        "ai",
+        "free"
+      ],
+      "categories": [
+        "content",
+        "social"
+      ]
+    },
+    {
+      "name": "Planable Captions",
+      "description": "Instagram-specific AI caption generator",
+      "url": "https://planable.io/instagram-caption-generator/",
+      "category": "content",
+      "tags": [
+        "content",
+        "social",
+        "ai",
+        "free"
+      ],
+      "categories": [
+        "content",
+        "social"
+      ]
+    },
+    {
+      "name": "Solidpoint",
+      "description": "AI-powered YouTube video summariser — paste a video URL to get a structured summary, key takeaways, and chapter breakdown without watching the full video",
+      "url": "https://solidpoint.ai/",
+      "category": "research",
+      "tags": [
+        "ai",
+        "writing",
+        "summarizer",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "PlayPhrase",
+      "description": "Search movies and TV shows by spoken dialogue — find the exact scene where a phrase is said, with instant video clip playback",
+      "url": "https://www.playphrase.me/",
+      "category": "content",
+      "tags": [
+        "content",
+        "movies",
+        "fun",
+        "free"
+      ],
+      "categories": [
+        "content",
+        "fun"
+      ]
+    },
+    {
+      "name": "EyeCannndy",
+      "description": "Curated archive of cinematic movie stills and colour palettes — visual inspiration for filmmakers, directors of photography, and designers",
+      "url": "https://eyecannndy.com",
+      "category": "design-resources",
+      "tags": [
+        "content",
+        "creative",
+        "movies",
+        "design"
+      ]
+    },
+    {
+      "name": "Film-Grab",
+      "description": "High-quality movie screenshot archive organised by film — reference for cinematography, colour grading, and visual storytelling",
+      "url": "https://film-grab.com",
+      "category": "design-resources",
+      "tags": [
+        "content",
+        "movies",
+        "design",
+        "free"
+      ]
+    },
+    {
+      "name": "Z-Library",
+      "description": "World's largest free e-book and article library",
+      "url": "https://z-lib.id/",
+      "category": "study",
+      "tags": [
+        "study",
+        "books",
+        "free"
+      ],
+      "categories": [
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "Welib.st",
+      "description": "Free online book and document library",
+      "url": "https://welib.st",
+      "category": "study",
+      "tags": [
+        "study",
+        "books",
+        "free"
+      ],
+      "categories": [
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "Human Benchmark",
+      "description": "Test reaction time, memory, typing speed and cognitive skills",
+      "url": "https://humanbenchmark.com/",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "games"
+      ]
+    },
+    {
+      "name": "Murdle",
+      "description": "Daily murder mystery logic puzzle game",
+      "url": "https://murdle.com",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "games",
+        "puzzle"
+      ]
+    },
+    {
+      "name": "The Useless Web",
+      "description": "Click a button — land on a random bizarre website",
+      "url": "https://theuselessweb.com",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free"
+      ]
+    },
+    {
+      "name": "Bored Button",
+      "description": "Instantly teleport to a random fun website",
+      "url": "https://www.boredbutton.com",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free"
+      ]
+    },
+    {
+      "name": "Wander The Web",
+      "description": "Discover random interesting corners of the internet",
+      "url": "https://wandertheweb.com",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free"
+      ]
+    },
+    {
+      "name": "Darebee",
+      "description": "Free science-based fitness programmes, illustrated workout plans, challenges, and nutrition guides — thousands of exercises requiring no gym equipment",
+      "url": "https://darebee.com/",
+      "category": "self-improvement",
+      "tags": [
+        "fun",
+        "free",
+        "fitness",
+        "exercise"
+      ]
+    },
+    {
+      "name": "CleanPNG",
+      "description": "Transparent PNG downloads large library",
+      "url": "https://cleanpng.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "SimilarPNG",
+      "description": "Find visually similar PNG images",
+      "url": "https://similarpng.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "PNGWing",
+      "description": "Free PNG clip art millions of images",
+      "url": "https://pngwing.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "PNGEgg",
+      "description": "High-quality transparent PNGs",
+      "url": "https://pngegg.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "PNGImg",
+      "description": "Large transparent PNG database",
+      "url": "https://pngimg.com",
+      "category": "design-resources",
+      "tags": [
+        "free",
+        "creative",
+        "image"
+      ]
+    },
+    {
+      "name": "URLVoid",
+      "description": "Check if a URL is safe or blacklisted",
+      "url": "https://www.urlvoid.com",
+      "category": "security",
+      "tags": [
+        "security",
+        "free"
+      ]
+    },
+    {
+      "name": "EmailVeritas",
+      "description": "Check if an email address is real, valid, or disposable",
+      "url": "https://emailveritas.com",
+      "category": "security",
+      "tags": [
+        "security",
+        "free"
+      ]
+    },
+    {
+      "name": "Findclone",
+      "description": "Reverse facial search Russian photo database",
+      "url": "https://findclone.ru/",
+      "category": "osint",
+      "tags": [
+        "security",
+        "faces"
+      ]
+    },
+    {
+      "name": "Search4Faces",
+      "description": "Facial recognition search engine",
+      "url": "https://search4faces.com/",
+      "category": "osint",
+      "tags": [
+        "security",
+        "faces"
+      ]
+    },
+    {
+      "name": "Facecheck.id",
+      "description": "Search the web by face photo",
+      "url": "https://facecheck.id/",
+      "category": "osint",
+      "tags": [
+        "security",
+        "ai",
+        "faces"
+      ]
+    },
+    {
+      "name": "PimEyes",
+      "description": "Powerful facial search engine",
+      "url": "https://pimeyes.com/",
+      "category": "osint",
+      "tags": [
+        "security",
+        "ai",
+        "faces"
+      ]
+    },
+    {
+      "name": "InstaUsername",
+      "description": "Check whether an Instagram username is available before creating or claiming it",
+      "url": "https://instausername.com/availability",
+      "category": "utilities",
+      "tags": [
+        "social",
+        "free"
+      ],
+      "categories": [
+        "utilities",
+        "social"
+      ]
+    },
+    {
+      "name": "Sejda PDF Editor",
+      "description": "Free online PDF editor — annotate, fill forms, sign, compress, merge and split PDF files right in the browser, no software install needed",
+      "url": "https://www.sejda.com/pdf-editor",
+      "category": "utilities",
+      "tags": [
+        "pdf",
+        "free",
+        "design"
+      ]
+    },
+    {
+      "name": "Kosmi.io",
+      "description": "Free platform for online hangout rooms and watch parties",
+      "url": "https://kosmi.io",
+      "category": "social",
+      "tags": [
+        "social",
+        "fun",
+        "free"
+      ],
+      "categories": [
+        "social",
+        "fun"
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "description": "OpenAI flagship conversational AI assistant",
+      "url": "https://chatgpt.com/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot"
+      ]
+    },
+    {
+      "name": "Happenstance AI",
+      "description": "AI-powered relationship and networking intelligence",
+      "url": "https://happenstance.ai/",
+      "category": "career-&-jobs",
+      "tags": [
+        "ai",
+        "networking"
+      ]
+    },
+    {
+      "name": "Lovable",
+      "description": "AI-powered full-stack web app builder from prompts",
+      "url": "https://lovable.dev/",
+      "category": "website-builders",
+      "tags": [
+        "ai",
+        "dev",
+        "no-code"
+      ]
+    },
+    {
+      "name": "Veo 3",
+      "description": "Google DeepMind state-of-the-art video generation model",
+      "url": "https://aistudio.google.com/models/veo-3",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "creative",
+        "video"
+      ]
+    },
+    {
+      "name": "Lenso AI",
+      "description": "AI-powered reverse image search engine — upload or paste a photo to find matching images, identify sources, detect face appearances, and track image usage across the web",
+      "url": "https://lenso.ai/en",
+      "category": "osint",
+      "tags": [
+        "ai",
+        "image",
+        "security"
+      ]
+    },
+    {
+      "name": "Gling AI",
+      "description": "AI-powered video editor that auto-removes filler words and silences for creators",
+      "url": "https://www.gling.ai/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "content",
+        "video",
+        "creative"
+      ],
+      "categories": [
+        "content",
+        "video-gen"
+      ]
+    },
+    {
+      "name": "Firebase",
+      "description": "Google's app development platform — auth, database, hosting & cloud functions",
+      "url": "https://firebase.google.com/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "free"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "description": "Open-source Firebase alternative — Postgres database, auth, storage & edge functions",
+      "url": "https://supabase.com/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "code",
+        "free"
+      ]
+    },
+    {
+      "name": "Google Antigravity",
+      "description": "Google's free agent-first IDE — spawn and orchestrate multiple autonomous AI agents across editor, terminal, and browser to plan, code, test, and deploy complex software tasks; supports Gemini, Claude, and GPT models",
+      "url": "https://antigravity.google/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "dev",
+        "free"
+      ],
+      "categories": [
+        "ai-agents",
+        "dev"
+      ]
+    },
+    {
+      "name": "Google Stitch",
+      "description": "Google Labs AI-powered UI design tool — describe a screen or component in plain text and get working, iterable design mockups you can refine and export to code",
+      "url": "https://stitch.withgoogle.com/",
+      "category": "design",
+      "tags": [
+        "ai",
+        "dev",
+        "design",
+        "free"
+      ],
+      "categories": [
+        "design",
+        "dev"
+      ]
+    },
+    {
+      "name": "Neal.fun",
+      "description": "Addictive interactive experiments — spend Bill Gates' money, life stats, and more",
+      "url": "https://neal.fun",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "interactive"
+      ]
+    },
+    {
+      "name": "Vatnisse Interactive",
+      "description": "Indie interactive game experiences on itch.io by Vatnisse",
+      "url": "https://vatnisse-interactive.itch.io",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "games"
+      ]
+    },
+    {
+      "name": "Draw a Stickman",
+      "description": "Draw your own stickman and watch it come to life in an interactive adventure",
+      "url": "https://drawastickman.com/",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "creative",
+        "games"
+      ]
+    },
+    {
+      "name": "Sort the Court!",
+      "description": "Cute browser game where you rule a kingdom by saying yes or no to your subjects",
+      "url": "https://graebor.itch.io/sort-the-court",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free",
+        "games"
+      ]
+    },
+    {
+      "name": "Project Gutenberg",
+      "description": "Over 70,000 free public domain e-books — classics, literature & non-fiction",
+      "url": "https://www.gutenberg.org/",
+      "category": "study",
+      "tags": [
+        "study",
+        "books",
+        "free"
+      ],
+      "categories": [
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "World Monitor App",
+      "description": "Real-time global intelligence dashboard — live news feeds, conflict tracking, OSINT alerts, financial markets, and geopolitical data aggregated in one view",
+      "url": "https://www.worldmonitor.app/",
+      "category": "public-knowledge",
+      "tags": [
+        "research",
+        "news",
+        "free"
+      ],
+      "categories": [
+        "public-knowledge",
+        "research"
+      ]
+    },
+    {
+      "name": "World Monitor",
+      "description": "Real-time global conflict and incident tracker — live maps, AI-generated summaries, DEFCON level tracker, and 170+ intelligence feeds for geopolitical situational awareness",
+      "url": "https://world-monitor.com/",
+      "category": "public-knowledge",
+      "tags": [
+        "research",
+        "news",
+        "free"
+      ],
+      "categories": [
+        "public-knowledge",
+        "research"
+      ]
+    },
+    {
+      "name": "TheGeoView",
+      "description": "Interactive geographic data visualisation and mapping explorer",
+      "url": "https://thegeoview.com/",
+      "category": "research",
+      "tags": [
+        "research",
+        "geography",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "public-knowledge"
+      ]
+    },
+    {
+      "name": "Iran Cost Ticker",
+      "description": "Real-time cost and economic data tracker for Iran",
+      "url": "https://iran-cost-ticker.com/",
+      "category": "public-knowledge",
+      "tags": [
+        "research",
+        "economics",
+        "free"
+      ],
+      "categories": [
+        "public-knowledge",
+        "research"
+      ]
+    },
+    {
+      "name": "Alison",
+      "description": "Free online courses and professional certifications across hundreds of subjects",
+      "url": "https://alison.com/",
+      "category": "study",
+      "tags": [
+        "study",
+        "courses",
+        "free"
+      ]
+    },
+    {
+      "name": "Open Culture",
+      "description": "Free cultural and educational media — courses, films, audiobooks, textbooks",
+      "url": "https://www.openculture.com/",
+      "category": "study",
+      "tags": [
+        "study",
+        "free",
+        "books",
+        "research"
+      ],
+      "categories": [
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "QuillBot Grammar Check",
+      "description": "Free AI-powered grammar, spelling and punctuation checker",
+      "url": "https://quillbot.com/grammar-check",
+      "category": "writing",
+      "tags": [
+        "ai",
+        "writing",
+        "grammar",
+        "free"
+      ],
+      "categories": [
+        "writing",
+        "utilities"
+      ]
+    },
+    {
+      "name": "Opencode",
+      "description": "Open-source AI coding agent for terminal, desktop, and IDE workflows with multi-model support, LSP context, parallel sessions, and shareable links.",
+      "url": "https://opencode.ai/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "dev",
+        "code",
+        "opensource"
+      ],
+      "categories": [
+        "ai-agents",
+        "dev"
+      ]
+    },
+    {
+      "name": "Monkey",
+      "description": "Free live video chat app for meeting new people through random matching, short calls, text chat, and social discovery features.",
+      "url": "https://monkey.app/",
+      "category": "social",
+      "tags": [
+        "social",
+        "video-chat",
+        "free"
+      ]
+    },
+    {
+      "name": "Ome TV",
+      "description": "Random video chat platform to meet strangers worldwide through live cam chat, text chat, and social discovery features",
+      "url": "https://ome.tv/",
+      "category": "social",
+      "tags": [
+        "social",
+        "video-chat",
+        "free"
+      ]
+    },
+    {
+      "name": "Omegle",
+      "description": "Unofficial Omegle-style random video chat — the original Omegle.com permanently shut down in November 2023; omegle.fun is a third-party clone offering anonymous 1-on-1 video and text chat with strangers",
+      "url": "https://omegle.fun/",
+      "category": "social",
+      "tags": [
+        "social",
+        "video-chat",
+        "free"
+      ]
+    },
+    {
+      "name": "My Stylus",
+      "description": "AI tool for academic writing, research, citations, paraphrasing, and essay support for students.",
+      "url": "https://mystylus.com/",
+      "category": "writing",
+      "tags": [
+        "ai",
+        "writing",
+        "academic",
+        "research"
+      ],
+      "categories": [
+        "writing",
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "description": "Free gamified learning app for languages and other subjects through short daily lessons.",
+      "url": "https://www.duolingo.com/",
+      "category": "study",
+      "tags": [
+        "study",
+        "language",
+        "gamified",
+        "free"
+      ]
+    },
+    {
+      "name": "Emergent",
+      "description": "AI app builder for creating and deploying full-stack web and mobile apps from prompts.",
+      "url": "https://app.emergent.sh/",
+      "category": "website-builders",
+      "tags": [
+        "ai",
+        "dev",
+        "no-code"
+      ]
+    },
+    {
+      "name": "Claude skills",
+      "description": "Curated GitHub collection of Claude prompt-codes for writing, reasoning, coding, research, and creative workflows — battle-tested system prompts for use with Claude API and products",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "category": "prompt",
+      "tags": [
+        "ai",
+        "prompts",
+        "code",
+        "free"
+      ],
+      "categories": [
+        "prompt",
+        "dev"
+      ]
+    },
+    {
+      "name": "Superpowers",
+      "description": "Open-source AI productivity prompt library — plug-and-play prompts for writing, research, coding, and creative workflows, compatible with any LLM",
+      "url": "https://github.com/obra/superpowers",
+      "category": "prompt",
+      "tags": [
+        "ai",
+        "prompts",
+        "productivity",
+        "free"
+      ],
+      "categories": [
+        "prompt",
+        "dev"
+      ]
+    },
+    {
+      "name": "W3 School",
+      "description": "A free learning site for web development tutorials, examples, and reference guides.",
+      "url": "https://www.w3schools.com/",
+      "category": "study",
+      "tags": [
+        "study",
+        "dev",
+        "code",
+        "free"
+      ],
+      "categories": [
+        "study",
+        "dev"
+      ]
+    },
+    {
+      "name": "Farhan Ashraf Dev",
+      "description": "A GitHub-based developer resource by Farhan Ashraf featuring practical tools, code projects, and technical utilities for developers.",
+      "url": "https://github.com/farhanashrafdev",
+      "category": "dev",
+      "tags": [
+        "github",
+        "dev",
+        "code",
+        "projects",
+        "utilities",
+        "free"
+      ],
+      "categories": [
+        "dev",
+        "study"
+      ]
+    },
+    {
+      "name": "Ishahirx",
+      "description": "A personal tech and cybersecurity-focused website featuring portfolio content, beginner-friendly cybersecurity resources, practical projects, and career-oriented learning material.",
+      "url": "https://www.itshahirx.com/",
+      "category": "study",
+      "tags": [
+        "cybersecurity",
+        "portfolio",
+        "learning",
+        "projects",
+        "security",
+        "education"
+      ],
+      "categories": [
+        "study",
+        "security"
+      ]
+    },
+    {
+      "name": "Fabric",
+      "description": "Open-source CLI framework with 100+ crowdsourced AI prompt patterns — pipe any content through terminal to summarise, extract insights, write essays, and automate AI workflows across 20+ LLM providers",
+      "url": "https://github.com/danielmiessler/fabric",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "free",
+        "opensource",
+        "prompts",
+        "cli"
+      ],
+      "categories": [
+        "dev",
+        "prompt"
+      ]
+    },
+    {
+      "name": "claude-mem",
+      "description": "Claude Code plugin that auto-captures session activity, compresses it with AI, and injects relevant context into future sessions — giving Claude persistent memory across projects",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "free",
+        "opensource",
+        "memory",
+        "claude"
+      ]
+    },
+    {
+      "name": "MemPalace",
+      "description": "Best-benchmarked open-source AI memory system — 96.6% on LongMemEval. Gives LLMs persistent cross-session memory using hybrid vector + keyword retrieval. Free, MIT licensed.",
+      "url": "https://github.com/MemPalace/mempalace",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "free",
+        "opensource",
+        "memory",
+        "research"
+      ]
+    },
+    {
+      "name": "Meta AI",
+      "description": "Meta's AI assistant powered by Llama — chat, image generation, and real-time search built into WhatsApp, Instagram, and the web",
+      "url": "https://meta.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "free",
+        "image"
+      ],
+      "categories": [
+        "ai-assistants",
+        "image-gen"
+      ]
+    },
+    {
+      "name": "Ollama",
+      "description": "Run Llama, Mistral, Gemma, DeepSeek and 100+ open-source LLMs locally on your machine — full privacy, no cloud, one command to install and run any model",
+      "url": "https://github.com/ollama/ollama",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "free",
+        "opensource",
+        "security",
+        "privacy",
+        "local"
+      ],
+      "categories": [
+        "dev",
+        "security"
+      ]
+    },
+    {
+      "name": "iLovePDF — PDF to Word",
+      "description": "Free online converter that turns PDFs into editable Word documents (.docx) — preserves formatting, handles scanned files with OCR, no signup needed",
+      "url": "https://www.ilovepdf.com/pdf_to_word",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "pdf"
+      ]
+    },
+    {
+      "name": "iLovePDF — Word to PDF",
+      "description": "Free online converter that turns Word documents into PDFs instantly — drag and drop, no signup, works in the browser",
+      "url": "https://www.ilovepdf.com/word_to_pdf",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "pdf"
+      ]
+    },
+    {
+      "name": "ImageCompressor.com",
+      "description": "Free browser-based image compressor — reduce JPEG, PNG, GIF, and SVG file sizes without visible quality loss, no per-file upload limits",
+      "url": "https://imagecompressor.com/",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "design",
+        "image"
+      ],
+      "categories": [
+        "utilities"
+      ]
+    },
+    {
+      "name": "Squoosh",
+      "description": "Google's open-source image compression app — compare codecs side-by-side (WebP, AVIF, MozJPEG), tweak quality live, runs entirely in the browser with no server uploads",
+      "url": "https://squoosh.app/",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "dev",
+        "design",
+        "image",
+        "opensource"
+      ],
+      "categories": [
+        "utilities",
+        "dev"
+      ]
+    },
+    {
+      "name": "ImageResizer — Compressor",
+      "description": "Free online image compressor and resizer — bulk compress JPEG, PNG, WebP up to 90% smaller, with optional resizing, right in the browser",
+      "url": "https://imageresizer.com/image-compressor",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "image"
+      ]
+    },
+    {
+      "name": "Compress-or-Die",
+      "description": "Advanced browser-based image compressor — maximum JPEG/PNG compression with fine-grained quality controls, metadata stripping, and side-by-side before/after preview",
+      "url": "https://compress-or-die.com/jpg",
+      "category": "utilities",
+      "tags": [
+        "free",
+        "utilities",
+        "design",
+        "image"
+      ],
+      "categories": [
+        "utilities"
+      ]
+    },
+    {
+      "name": "TinyFish",
+      "description": "AI web agent infrastructure — describe a task in plain English and TinyFish navigates live websites, logs in, extracts data, and automates workflows at scale via API",
+      "url": "https://www.tinyfish.ai/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "dev",
+        "automation",
+        "agents"
+      ],
+      "categories": [
+        "ai-agents",
+        "dev"
+      ]
+    },
+    {
+      "name": "GoatCounter",
+      "description": "Privacy-friendly, open-source website analytics — no cookies, GDPR compliant, shows page views, countries, referrers and visit times. Free for personal use.",
+      "url": "https://www.goatcounter.com/",
+      "category": "seo-analytics",
+      "tags": [
+        "dev",
+        "free",
+        "opensource",
+        "privacy",
+        "analytics"
+      ],
+      "categories": [
+        "seo-analytics",
+        "dev"
+      ]
+    },
+    {
+      "name": "Awesome NotebookLM Prompts",
+      "description": "Curated collection of field-tested NotebookLM prompts for turning papers, notes, and transcripts into structured slide decks, summaries, and study materials",
+      "url": "https://github.com/serenakeyitan/awesome-notebookLM-prompts",
+      "category": "prompt",
+      "tags": [
+        "ai",
+        "free",
+        "research",
+        "prompts",
+        "opensource"
+      ],
+      "categories": [
+        "prompt",
+        "research"
+      ]
+    },
+    {
+      "name": "Google Colab",
+      "description": "Free cloud-based Jupyter notebook environment — write and run Python in the browser with free GPU/TPU access, ideal for ML, data science and AI experiments",
+      "url": "https://colab.research.google.com/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "free",
+        "research",
+        "ai",
+        "python",
+        "ml"
+      ],
+      "categories": [
+        "dev",
+        "research",
+        "study"
+      ]
+    },
+    {
+      "name": "Google AI Studio",
+      "description": "Browser-based playground for Google's Gemini models — test prompts, tune parameters, generate API keys, and export production-ready code. Free to use.",
+      "url": "https://aistudio.google.com/welcome",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "free",
+        "gemini",
+        "api",
+        "prompts"
+      ],
+      "categories": [
+        "dev",
+        "ai-assistants"
+      ]
+    },
+    {
+      "name": "Google Earth Engine",
+      "description": "Cloud-based geospatial analysis platform with petabytes of satellite imagery — run planetary-scale environmental research, map land changes, and detect trends. Free for non-commercial use.",
+      "url": "https://earthengine.google.com/",
+      "category": "research",
+      "tags": [
+        "research",
+        "dev",
+        "free",
+        "maps",
+        "data",
+        "science"
+      ],
+      "categories": [
+        "research",
+        "dev"
+      ]
+    },
+    {
+      "name": "Google Labs",
+      "description": "Google's experimental AI playground — explore and try early-stage AI experiments across creativity, productivity and generative media before they become mainstream products",
+      "url": "https://labs.google/lll/en",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "free",
+        "fun",
+        "creative",
+        "experimental"
+      ],
+      "categories": [
+        "ai-directories",
+        "design"
+      ]
+    },
+    {
+      "name": "Qwen Image Layered",
+      "description": "Qwen's layered image generation playground on HuggingFace — create and edit images with independently controllable layers for precise AI image composition",
+      "url": "https://huggingface.co/spaces/Qwen/Qwen-Image-Layered",
+      "category": "image-gen",
+      "tags": [
+        "ai",
+        "image",
+        "creative",
+        "free"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "Sansad TV",
+      "description": "India's official parliamentary TV channel — live Parliament sessions, Lok Sabha & Rajya Sabha debates, committees, and public affairs programming",
+      "url": "https://sansadtv.nic.in/",
+      "category": "public-knowledge",
+      "tags": [
+        "india",
+        "news",
+        "free"
+      ],
+      "categories": [
+        "public-knowledge",
+        "india"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "Bolt.new",
+      "description": "AI-powered full-stack web app builder by StackBlitz — describe your app, get working code with live preview, and deploy instantly inside the browser",
+      "url": "https://bolt.new/",
+      "category": "website-builders",
+      "tags": [
+        "ai",
+        "dev",
+        "no-code"
+      ],
+      "categories": [
+        "website-builders",
+        "ai-agents"
+      ]
+    },
+    {
+      "name": "VibeVoice",
+      "description": "Microsoft's open-source 1.5B parameter text-to-speech model — expressive, emotion-aware voice synthesis with style and tone control via HuggingFace",
+      "url": "https://huggingface.co/microsoft/VibeVoice-1.5B",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "tts",
+        "free",
+        "opensource"
+      ],
+      "categories": [
+        "audio",
+        "dev"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "VibeVoice (GitHub)",
+      "description": "Source code and integration docs for Microsoft's VibeVoice expressive TTS model — embed high-quality controllable voice synthesis into your own apps",
+      "url": "https://github.com/microsoft/VibeVoice",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "audio",
+        "dev",
+        "free",
+        "opensource"
+      ],
+      "categories": [
+        "dev",
+        "audio"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "OpenClaw AI",
+      "description": "Open-source self-hosted AI agent platform — connect messaging apps (Telegram, WhatsApp, Discord) to always-on AI coding agents via a secure gateway, with a skill marketplace and model-agnostic runtime",
+      "url": "https://openclaw.ai/",
+      "category": "ai-agents",
+      "tags": [
+        "ai"
+      ],
+      "categories": [
+        "ai-agents",
+        "dev"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "NVIDIA NemoClaw",
+      "description": "NVIDIA's open-source security stack for deploying sandboxed, always-on AI agents — installs NVIDIA OpenShell runtime in one command, adding privacy controls, policy enforcement, and lifecycle management to OpenClaw agent deployments",
+      "url": "https://www.nvidia.com/en-us/ai/nemoclaw/",
+      "category": "ai-agents",
+      "tags": [
+        "ai"
+      ],
+      "categories": [
+        "ai-agents",
+        "security"
+      ],
+      "newUntil": "2026-05-22T11:09:22.194Z"
+    },
+    {
+      "name": "Paperclip",
+      "description": "Minimal peer-to-peer file sharing tool — send files directly between browsers with no upload size limits and no account required",
+      "url": "https://paperclip.ing/",
+      "category": "utilities",
+      "tags": [
+        "utilities",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "OpenFang",
+      "description": "Open-source alternative firmware for Xiaofang and compatible smart cameras — gives developers and security researchers full local control over IoT devices",
+      "url": "https://www.openfang.sh/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "security",
+        "opensource",
+        "iot",
+        "free"
+      ],
+      "categories": [
+        "dev",
+        "security"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Google Sites",
+      "description": "Free no-code website builder by Google — create professional multi-page sites with drag-and-drop editor, fully integrated with Google Workspace",
+      "url": "https://sites.google.com",
+      "category": "website-builders",
+      "tags": [
+        "website",
+        "free",
+        "no-code"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Netlify",
+      "description": "Frontend cloud platform for deploying static sites and web apps — git-push deployment, global CDN, serverless functions, form handling, and edge network out of the box",
+      "url": "https://www.netlify.com/",
+      "category": "website-builders",
+      "tags": [
+        "dev",
+        "hosting",
+        "free"
+      ],
+      "categories": [
+        "website-builders",
+        "dev"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "OpenAI Privacy Filter",
+      "description": "Open-source PII detection and redaction tool by OpenAI — scan and clean datasets of personal information before using in AI training pipelines",
+      "url": "https://github.com/openai/privacy-filter",
+      "category": "security",
+      "tags": [
+        "security",
+        "privacy",
+        "ai",
+        "free",
+        "opensource"
+      ],
+      "categories": [
+        "security",
+        "dev"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "GodPrompter",
+      "description": "AI prompt engineering platform — generate, test, and refine high-quality prompts for ChatGPT, Claude, Gemini and other LLMs across various use cases",
+      "url": "https://godprompter.com/",
+      "category": "prompt",
+      "tags": [
+        "ai",
+        "prompts",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Career Ops",
+      "description": "Open-source AI-powered career toolkit — automates resume tailoring, job tracking, and cover letter generation for faster and smarter job applications",
+      "url": "https://github.com/santifer/career-ops",
+      "category": "career-&-jobs",
+      "tags": [
+        "career",
+        "ai",
+        "free",
+        "opensource"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "JobSync",
+      "description": "Open-source job application manager — sync and track your applications across multiple job boards from a single organised dashboard",
+      "url": "https://github.com/Gsync/jobsync",
+      "category": "career-&-jobs",
+      "tags": [
+        "career",
+        "jobs",
+        "free",
+        "opensource"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "National Digital Library of India",
+      "description": "India's largest free digital learning repository — 90M+ academic resources including books, papers, theses, and journals from thousands of institutions",
+      "url": "https://www.ndl.gov.in/",
+      "category": "research",
+      "tags": [
+        "india",
+        "study",
+        "books",
+        "research",
+        "free"
+      ],
+      "categories": [
+        "research",
+        "study",
+        "india"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Drafted AI",
+      "description": "AI-powered hiring and recruiting platform — automates candidate sourcing, screening, and outreach to help teams hire faster with less manual effort",
+      "url": "https://www.drafted.ai/",
+      "category": "career-&-jobs",
+      "tags": [
+        "ai",
+        "career",
+        "hiring"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "ChatGPT Codex",
+      "description": "OpenAI's cloud-based AI coding agent — runs autonomously in a sandboxed environment to write, test, debug, and execute multi-file code tasks",
+      "url": "https://chatgpt.com/codex/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "dev",
+        "code"
+      ],
+      "categories": [
+        "ai-agents",
+        "dev"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Cloudflare",
+      "description": "Global cloud platform — CDN, DDoS protection, DNS, Zero Trust security, serverless Workers, R2 storage, and developer infrastructure with a generous free tier",
+      "url": "https://www.cloudflare.com/en-in/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "security",
+        "hosting",
+        "free"
+      ],
+      "categories": [
+        "dev",
+        "security"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Google Pomelli",
+      "description": "Google Labs & DeepMind AI marketing tool — enter your website to build a 'Business DNA' (tone, colours, fonts), then generate on-brand social, ad and website campaign assets. Availability depends on supported countries.",
+      "url": "https://labs.google.com/pomelli/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "design",
+        "creative",
+        "free"
+      ],
+      "categories": [
+        "content",
+        "design"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Manus",
+      "description": "General-purpose autonomous AI agent — executes complex multi-step tasks including research, coding, data analysis, and web browsing with minimal human input",
+      "url": "https://manus.im/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "agents",
+        "automation"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "NCS Beta Cloud",
+      "description": "India's National Career Service cloud portal — connects job seekers, employers, training partners, and career advisors under a single government platform",
+      "url": "https://betacloud.ncs.gov.in/",
+      "category": "career-&-jobs",
+      "tags": [
+        "india",
+        "career",
+        "jobs",
+        "free"
+      ],
+      "categories": [
+        "career-&-jobs",
+        "india"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Skill India Digital",
+      "description": "India's official digital skills hub — free government-backed short courses, industry certifications, and job placement programmes across hundreds of sectors",
+      "url": "https://www.skillindiadigital.gov.in/home",
+      "category": "study",
+      "tags": [
+        "india",
+        "study",
+        "courses",
+        "free"
+      ],
+      "categories": [
+        "study",
+        "india"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "There's An AI For That",
+      "description": "The largest AI tools database — 10,000+ tools across 2,000+ tasks, updated daily to surface the best new AI releases by use case",
+      "url": "https://theresanaiforthat.com/",
+      "category": "ai-directories",
+      "tags": [
+        "ai",
+        "directory",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Handshake",
+      "description": "Student and early-career job marketplace — connect with 1M+ employers for internships, entry-level roles, and on-campus recruiting events",
+      "url": "https://joinhandshake.com/",
+      "category": "career-&-jobs",
+      "tags": [
+        "career",
+        "jobs",
+        "students"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Data Annotation Tech",
+      "description": "Freelance AI data annotation platform — earn money by labeling datasets, writing and rating prompts, and providing expert human feedback to train AI models",
+      "url": "https://dataannotation.tech/",
+      "category": "career-&-jobs",
+      "tags": [
+        "career",
+        "ai",
+        "freelance"
+      ],
+      "categories": [
+        "career-&-jobs"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Alignerr",
+      "description": "Freelance AI model training and evaluation jobs — review AI responses, write expert prompts, and provide domain-specific feedback to improve AI systems",
+      "url": "https://www.alignerr.com/jobs",
+      "category": "career-&-jobs",
+      "tags": [
+        "career",
+        "ai",
+        "freelance"
+      ],
+      "categories": [
+        "career-&-jobs"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Git Reverse",
+      "description": "Reverse-engineer and explore Git commit history visually — trace changes, recover deleted code, undo commits, and understand project evolution over time",
+      "url": "https://www.gitreverse.com/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "git",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Jules by Google",
+      "description": "Google's async AI coding agent — assign a GitHub issue and Jules clones your repo into a secure cloud VM, writes code, fixes bugs, and opens pull requests while you do other things. Free tier: 15 tasks/day. Paid tiers via Google AI Pro/Ultra. Powered by Gemini 3.1 Pro.",
+      "url": "https://jules.google.com/session",
+      "category": "ai-agents",
+      "categories": [
+        "ai-agents",
+        "dev"
+      ],
+      "tags": [
+        "coding agent",
+        "github",
+        "async",
+        "google",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Octogent",
+      "description": "Fully autonomous local AI agent — 8 parallel workers, zero API costs, persistent memory, 10+ built-in tools, and self-healing tasks. Runs on your hardware forever via Ollama. Note: includes Pump.fun agentic mode and on-chain tokenomics; review those elements before use.",
+      "url": "https://www.octogent.com/",
+      "category": "ai-agents",
+      "categories": [
+        "ai-agents",
+        "dev"
+      ],
+      "tags": [
+        "autonomous agent",
+        "local",
+        "ollama",
+        "opensource"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Draftly",
+      "description": "AI-powered 3D cinematic website builder — describe a scroll site in a prompt; AI generates a video, extracts frames, and outputs production-ready HTML/CSS/JS with a 3D parallax scroll effect. No WebGL, no Three.js, no coding required.",
+      "url": "https://www.draftly.space/",
+      "category": "website-builders",
+      "categories": [
+        "website-builders",
+        "design"
+      ],
+      "tags": [
+        "3d website",
+        "cinematic",
+        "no-code",
+        "ai"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Emily AI",
+      "description": "AI productivity Chrome extension — visit any webpage or YouTube video to ask questions, get summaries, extract structured data, generate social posts, and translate content in real time without leaving the tab. Supports GPT-4o, Claude, DeepSeek, Gemini, and more.",
+      "url": "https://meetemily.ai/",
+      "category": "ai-assistants",
+      "categories": [
+        "ai-assistants",
+        "utilities"
+      ],
+      "tags": [
+        "chrome extension",
+        "browser ai",
+        "summarizer",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Wispr Flow",
+      "description": "AI voice dictation tool — speak naturally and get clean, polished text in any app 4x faster than typing; auto-removes filler words, adds punctuation, and adapts tone by context. Works in every app on Mac, Windows, iOS, and Android. HIPAA-ready, SOC 2 Type II compliant, supports 100+ languages including Hinglish.",
+      "url": "https://wisprflow.ai/",
+      "category": "audio",
+      "categories": [
+        "audio",
+        "writing",
+        "utilities"
+      ],
+      "tags": [
+        "voice to text",
+        "dictation",
+        "accessibility",
+        "speech"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Shodan",
+      "description": "Search engine for internet-connected devices — scans and indexes servers, webcams, routers, IoT devices, and industrial control systems by open ports, service banners, software versions, and known CVE",
+      "url": "https://www.shodan.io/",
+      "category": "osint",
+      "tags": [
+        "osint",
+        "internet scanner",
+        "iot",
+        "cybersecurity",
+        "free"
+      ]
+    },
+    {
+      "name": "FOFA",
+      "description": "Chinese-developed cyberspace mapping search engine — indexes 4B+ global internet assets using fingerprint-based queries with strong Asian infrastructure coverage. Used for defensive asset mapping and ",
+      "url": "https://en.fofa.info/",
+      "category": "osint",
+      "tags": [
+        "osint",
+        "internet scanner",
+        "cyberspace mapping",
+        "fingerprint"
+      ]
+    },
+    {
+      "name": "Censys",
+      "description": "Internet intelligence platform — continuously scans all 65,535 ports and 200+ protocols to index every internet-facing host, certificate, and service globally. Used by CISA and Fortune 500 SOC teams f",
+      "url": "https://search.censys.io/",
+      "category": "osint",
+      "tags": [
+        "osint",
+        "internet scanner",
+        "attack surface",
+        "ssl certificates",
+        "free"
+      ]
+    },
+    {
+      "name": "Umingle",
+      "description": "Free random video and text chat platform — connect instantly with strangers worldwide with no sign-up required; supports optional interest-tag matching, one-on-one video or text mode, and mobile browser access. 18+ only. Moderated with reporting tools.",
+      "url": "https://umingle.com/",
+      "category": "social",
+      "tags": [
+        "random chat",
+        "video-chat",
+        "anonymous",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "Design Arena",
+      "description": "Crowdsourced benchmark for AI-generated design — submit a prompt, see outputs from four AI models side-by-side, and vote on the best result. Community votes power live Elo-based leaderboards ranking w",
+      "url": "https://www.designarena.ai/",
+      "category": "ai-directories",
+      "tags": [
+        "ai benchmark",
+        "design comparison",
+        "elo ranking",
+        "crowdsourced",
+        "free"
+      ],
+      "categories": [
+        "ai-directories",
+        "design"
+      ]
+    },
+    {
+      "name": "Census of India",
+      "description": "Official Government of India census data portal — access population tables, demographic statistics, and district/village-level data from the 2001 and 2011 censuses, with a searchable Digital Library, data API, and Population Finder covering 85+ indicators at sub-district and ward level.",
+      "url": "https://censusindia.gov.in/census.website/en",
+      "category": "public-knowledge",
+      "categories": [
+        "public-knowledge",
+        "research",
+        "india"
+      ],
+      "tags": [
+        "census",
+        "demographics",
+        "india",
+        "government",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "India.gov.in",
+      "description": "National Portal of India — official single-window gateway to all central and state government services, schemes, laws, and public information; browsable by citizen segment (farmer, student, senior citizen, business) and sector, in multiple Indian languages.",
+      "url": "https://www.india.gov.in/",
+      "category": "public-knowledge",
+      "categories": [
+        "public-knowledge",
+        "india"
+      ],
+      "tags": [
+        "government",
+        "india",
+        "services",
+        "portal",
+        "free"
+      ],
+      "newUntil": "2026-07-25T09:38:01.837Z"
+    },
+    {
+      "name": "OSINT Framework",
+      "description": "Interactive web-based mind-map directory of 500+ free OSINT tools organised by investigation type — usernames, email addresses, domains, IP addresses, social networks, geolocation, images, dark web, c",
+      "url": "https://osintframework.com/",
+      "category": "osint",
+      "tags": [
+        "osint",
+        "directory",
+        "investigation",
+        "cybersecurity",
+        "free"
+      ],
+      "newUntil": "2026-10-04T23:01:59.153Z"
+    },
+    {
+      "name": "Flash AI",
+      "description": "AI shopping assistant — prepend flash.co/ before any product page URL to get an instant verdict aggregating expert reviews, YouTube, Reddit, and verified buyer signals. Also compares real-time prices across 15,000+ merchants. Founded by former Flipkart exec, backed by Blume Ventures. Also accessible at flash.co.",
+      "url": "https://flash.tech/",
+      "category": "shopping",
+      "categories": [
+        "shopping",
+        "utilities"
+      ],
+      "tags": [
+        "shopping",
+        "price comparison",
+        "product research",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:23:25.120Z"
+    },
+    {
+      "name": "Headroom",
+      "description": "Open-source context compression layer for AI agents — intelligently compresses tool outputs, logs, RAG chunks, files, and conversation history before they reach the LLM, cutting tokens by 60-95% with no quality loss. Available as a Python/TS library, drop-in proxy, or MCP server. Wraps Claude Code, Codex, Cursor, and more. 48k+ GitHub stars.",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "category": "ai-agents",
+      "categories": [
+        "ai-agents",
+        "dev"
+      ],
+      "tags": [
+        "context compression",
+        "tokens",
+        "llm proxy",
+        "mcp",
+        "opensource"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Z.ai Chat",
+      "description": "Zhipu AI's free GLM-powered chatbot — reasoning, coding, and web search in one interface",
+      "url": "https://chat.z.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "vidIQ",
+      "description": "YouTube SEO and analytics toolkit — keyword research, competitor tracking, and AI title/thumbnail suggestions for creators",
+      "url": "https://vidiq.com/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "content"
+      ],
+      "categories": [
+        "content",
+        "seo-analytics"
+      ],
+      "newUntil": "2026-10-04T23:33:27.690Z"
+    },
+    {
+      "name": "InclusionAI (Ant Group)",
+      "description": "Ant Group's open-source AGI research org on GitHub — LLMs (Ling, LLaDA2.0), multi-agent infrastructure, and embodied AI projects",
+      "url": "https://github.com/inclusionAI",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "opensource",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Inclusion AI",
+      "description": "Official site for Ant Group's InclusionAI initiative — open-source LLMs and AGI research",
+      "url": "https://www.inclusion-ai.org/",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "research"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Descript",
+      "description": "AI-powered video and podcast editor — edit media by editing a text transcript, with AI voice cloning and screen recording",
+      "url": "https://www.descript.com/",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "video",
+        "audio",
+        "content"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "video-gen",
+        "audio"
+      ]
+    },
+    {
+      "name": "Google Trends",
+      "description": "Explore what's trending in Google Search across regions, topics, and time — free for research and content planning",
+      "url": "https://trends.google.com/trends/",
+      "category": "research",
+      "tags": [
+        "research",
+        "free",
+        "content"
+      ],
+      "categories": [
+        "research",
+        "content",
+        "seo-analytics"
+      ],
+      "newUntil": "2026-10-04T23:19:40.451Z"
+    },
+    {
+      "name": "Pictory",
+      "description": "AI video creation platform — turns scripts, articles, or long-form video into short, captioned social clips",
+      "url": "https://pictory.ai/",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "video",
+        "content"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "video-gen",
+        "content"
+      ]
+    },
+    {
+      "name": "Vāgdhenu",
+      "description": "Open-source, meter-aware Sanskrit śloka-to-chant text-to-speech system built by an IISc Bengaluru professor — paste a verse in any Indian script and hear it chanted",
+      "url": "https://prathosh.in/vagdhenu/#app",
+      "category": "audio",
+      "tags": [
+        "ai",
+        "audio",
+        "research",
+        "india",
+        "opensource",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "audio",
+        "india",
+        "research"
+      ]
+    },
+    {
+      "name": "Bhāgavata-VāNi",
+      "description": "Free app for the complete Śrīmad Bhāgavatam (all 12 books) with synced AI chant audio and karaoke-style highlighting in 10 Indian scripts — works offline, no ads",
+      "url": "https://bhagavatavani.com/",
+      "category": "study",
+      "tags": [
+        "india",
+        "audio",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "study",
+        "audio",
+        "india"
+      ]
+    },
+    {
+      "name": "Vāgbodhinī",
+      "description": "AI Sanskrit chant tutor — paste any verse, hear a meter-aware reference chant, then chant along for syllable-by-syllable pronunciation scoring",
+      "url": "https://prathosh.in/vagbodhini/",
+      "category": "study",
+      "tags": [
+        "ai",
+        "study",
+        "audio",
+        "india",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "study",
+        "india"
+      ]
+    },
+    {
+      "name": "Make",
+      "description": "Visual no-code automation platform — connect apps and AI models into multi-step workflows (formerly Integromat)",
+      "url": "https://www.make.com/en",
+      "category": "dev",
+      "tags": [
+        "no-code",
+        "dev"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "ViralityAI",
+      "description": "AI-powered content discovery tool — enter a keyword to surface trending hooks, ideas, and competitor posts by keyword rather than hashtag",
+      "url": "https://viralityai.net/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "content",
+        "social"
+      ],
+      "newUntil": "2026-10-04T23:33:43.541Z"
+    },
+    {
+      "name": "Munch Studio",
+      "description": "AI video repurposing platform — turns long-form videos and podcasts into captioned, platform-ready short clips for TikTok, Reels, and Shorts",
+      "url": "https://www.munchstudio.com/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "video",
+        "content"
+      ],
+      "categories": [
+        "content",
+        "video-gen"
+      ],
+      "newUntil": "2026-10-04T23:15:02.443Z"
+    },
+    {
+      "name": "Oxaam",
+      "description": "Exam-prep and digital-services hub that resells shared-account subscriptions",
+      "warning": "Markets itself as an exam-prep/digital-services hub, but functions as a shared-account marketplace reselling access to premium subscriptions (Netflix, Claude Max, Perplexity Pro, etc.) via shared login credentials rather than your own account — likely breaches those services' terms, and Trustpilot has suppressed its rating for guideline violations.",
+      "url": "https://www.oxaam.com/",
+      "category": "shopping",
+      "tags": [
+        "shopping",
+        "subscriptions"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Free To Use — Music",
+      "description": "Unlimited free royalty-free background music downloads, no sign-up required — attribution needed unless you subscribe",
+      "url": "https://freetouse.com/music",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "free",
+        "content"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Abacus.AI",
+      "description": "Enterprise AI platform — ChatLLM workspace, autonomous AI agents, and custom LLM/ML deployment tools",
+      "url": "https://abacus.ai/",
+      "category": "ai-agents",
+      "tags": [
+        "ai"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Genspark",
+      "description": "AI \"Super Agent\" platform — combines search, agents, and generative tools to complete multi-step tasks and generate content",
+      "url": "https://www.genspark.ai/",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Cliphi",
+      "description": "AI podcast and livestream clip maker — paste a video link to auto-detect highlights and generate captioned vertical clips with AI music",
+      "url": "https://www.cliphi.com/",
+      "category": "content",
+      "tags": [
+        "ai",
+        "video",
+        "content",
+        "free"
+      ],
+      "categories": [
+        "content",
+        "video-gen"
+      ],
+      "newUntil": "2026-10-04T23:15:19.956Z"
+    },
+    {
+      "name": "Histography",
+      "description": "Interactive visual timeline of world history from the Big Bang to today, built from Wikipedia data",
+      "url": "https://histography.io/",
+      "category": "fun",
+      "tags": [
+        "research",
+        "fun",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "fun",
+        "research"
+      ]
+    },
+    {
+      "name": "FutureMe",
+      "description": "Write a letter to your future self, scheduled for delivery by email years from now",
+      "url": "https://www.futureme.org/",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Radio Garden",
+      "description": "Explore and listen to live radio stations from around the world on an interactive globe",
+      "url": "https://radio.garden/settings",
+      "category": "fun",
+      "tags": [
+        "audio",
+        "fun",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "PC Bio Unlock",
+      "description": "Open-source app that unlocks your Windows, Linux, or macOS PC with your phone's fingerprint or face — your password never leaves your PC",
+      "url": "https://github.com/MeisApps/pcbu-desktop",
+      "category": "security",
+      "tags": [
+        "security",
+        "opensource",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "NVIDIA Nemotron 3 Ultra",
+      "description": "NVIDIA's open-weight, 550B-parameter frontier reasoning model built for long-running agentic workflows, with a 1M-token context window",
+      "url": "https://research.nvidia.com/labs/nemotron/Nemotron-3-Ultra/",
+      "category": "dev",
+      "tags": [
+        "ai",
+        "dev",
+        "opensource",
+        "research",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Focus Room",
+      "description": "Turns any YouTube video or playlist into a structured course with notes, progress tracking, and a built-in Pomodoro timer",
+      "url": "https://focusroom.club/",
+      "category": "study",
+      "tags": [
+        "study",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "study",
+        "self-improvement"
+      ]
+    },
+    {
+      "name": "Hop.Earth",
+      "description": "Free browser-based 3D driving game that lets you drive anywhere on Earth, generating roads and terrain live from OpenStreetMap and satellite data",
+      "url": "https://hop.earth/",
+      "category": "fun",
+      "tags": [
+        "fun",
+        "games",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Clarify Your Brain",
+      "description": "PAID PRODUCT ($27 one-time): An indie-made Obsidian vault template plus guide for using Claude as a personal knowledge/life-organization system. Not a standalone app — quality and support depend entirely on one independent creator.",
+      "url": "https://clarifyyourbrain.com/#offer",
+      "category": "self-improvement",
+      "tags": [
+        "obsidian",
+        "notes",
+        "paid"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "BooksWagon",
+      "description": "Indian online bookstore with a large catalog of new and used books shipped across India",
+      "url": "https://www.bookswagon.com/",
+      "category": "shopping",
+      "tags": [
+        "india",
+        "books"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "shopping",
+        "india"
+      ]
+    },
+    {
+      "name": "Crossword",
+      "description": "Crossword Bookstores — one of India's largest book and stationery retail chains, with online shopping",
+      "url": "https://www.crossword.in/",
+      "category": "shopping",
+      "tags": [
+        "india",
+        "books"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "shopping",
+        "india"
+      ]
+    },
+    {
+      "name": "Clankart Books",
+      "description": "Online marketplace for buying and selling books in India",
+      "url": "https://www.clankart.com/books",
+      "category": "shopping",
+      "tags": [
+        "india",
+        "books"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "shopping",
+        "india"
+      ]
+    },
+    {
+      "name": "MyPustak",
+      "description": "Indian platform for buying, selling, and renting new and secondhand books",
+      "url": "https://www.mypustak.com/",
+      "category": "shopping",
+      "tags": [
+        "india",
+        "books"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "shopping",
+        "india"
+      ]
+    },
+    {
+      "name": "God's Eye View",
+      "description": "Open-source live 3D globe visualizing public spatial-intelligence data — aircraft, ships, satellites, fires, and public cameras. Explicitly excludes person-tracking or facial recognition by project po",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "category": "public-knowledge",
+      "tags": [
+        "dev",
+        "opensource",
+        "osint",
+        "free"
+      ],
+      "newUntil": "2026-10-04T23:08:34.990Z"
+    },
+    {
+      "name": "Hermes Agent",
+      "description": "Open-source, self-improving AI coding/task agent by Nous Research — learns skills from experience and works with any model provider",
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "dev",
+        "opensource",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "OmniRoute",
+      "description": "Open-source AI gateway — one OpenAI-compatible endpoint routing across 300+ model providers with auto-fallback and token-saving compression",
+      "url": "https://github.com/diegosouzapw/OmniRoute",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "opensource",
+        "free",
+        "ai"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "MaxAI",
+      "description": "Browser extension AI sidebar — summarize, write, translate, and chat with GPT/Claude/Gemini on any webpage",
+      "url": "https://www.maxai.co/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Creatoom",
+      "description": "Library of free and premium PSD mockups for branding, packaging, and product presentations",
+      "url": "https://creatoom.com/",
+      "category": "design-resources",
+      "tags": [
+        "design",
+        "freemium"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Unblast",
+      "description": "Free design resources — mockups, fonts, icons, illustrations, and UI kits for designers",
+      "url": "https://unblast.com/",
+      "category": "design-resources",
+      "tags": [
+        "design",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "GoodMockups",
+      "description": "Free high-quality PSD mockup templates for devices, packaging, and branding presentations",
+      "url": "https://goodmockups.com/",
+      "category": "design-resources",
+      "tags": [
+        "design",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Artkit",
+      "description": "Collection of free, browser-based creative tools for image editing, motion graphics, and web graphics",
+      "url": "https://artkit.cc/",
+      "category": "design",
+      "tags": [
+        "design",
+        "creative",
+        "free"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "Hura",
+      "description": "AI mental-health and journaling companion built around its own crypto token",
+      "warning": "AI mental-health/journaling companion (mood tracking, therapy chat, breathing exercises) built by a gaming studio around its own ERC-20 token (LYA, Polygon) with 'blockchain-secured privacy' — it mixes sensitive mental-health data with a speculative crypto scheme. Exercise caution before entering personal health information.",
+      "url": "https://hura.huralya.com/",
+      "category": "self-improvement",
+      "tags": [
+        "mental-health",
+        "crypto",
+        "journaling"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z"
+    },
+    {
+      "name": "ArtStudio.com",
+      "description": "Art studio website at artstudio.com — not the ArtStudio Pro painting app (luckyclan.com). Does not fit a tool category, so it is held under Other.",
+      "url": "https://www.artstudio.com/",
+      "category": "other",
+      "tags": [
+        "art",
+        "design"
+      ],
+      "newUntil": "2026-10-03T22:22:52.592Z",
+      "categories": [
+        "other",
+        "design"
+      ]
+    },
+    {
+      "name": "LibertAI",
+      "description": "Decentralized, privacy-focused AI chat from LibertAI, running open-source models on Aleph Cloud with an OpenAI-compatible API and TEE-backed confidential inference. Chat does not require an account. Has an optional native LTAI crypto token that is not needed to use the chat.",
+      "url": "https://chat.libertai.io/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "privacy",
+        "decentralized",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "FreedomGPT",
+      "description": "Multi-model AI chat platform by Age of AI, LLC - its own Liberty model plus other models and roleplay characters. 'Uncensored' applies only to some models; the catalog also includes censored ones. Free use is limited with paid plans for full access, and the company promotes a separate FNT utility token.",
+      "url": "https://www.freedomgpt.com/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "uncensored",
+        "privacy"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Liberty AI",
+      "description": "Private AI search and deep-research platform that says it runs open-source models on decentralized, zero-data-retention infrastructure with no Big Tech LLMs and no training on your queries. Free tier (15 images and 2 videos per month); Pro $9.99/mo, Max $99.99/mo; Ghost Mode (nothing stored) is paid. Privacy claims are self-reported.",
+      "url": "https://lbrty.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "privacy",
+        "uncensored",
+        "research",
+        "freemium"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Venice",
+      "description": "Private, uncensored AI platform for chat, image, code and video, founded by Erik Voorhees; says it does not log prompts or responses. Limited free tier (about 10 text prompts per day) plus paid Pro. Has optional VVV/DIEM crypto tokens for API access - not required to use the app.",
+      "url": "https://venice.ai/",
+      "category": "ai-assistants",
+      "tags": [
+        "ai",
+        "chatbot",
+        "privacy",
+        "uncensored",
+        "image",
+        "freemium"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Free for Dev",
+      "description": "Community-maintained GitHub list of SaaS, PaaS and IaaS services with free tiers for developers - hosting, databases, CI/CD, auth, monitoring and more. Free tiers change often, so check each service's current terms.",
+      "url": "https://free-for.dev/",
+      "category": "dev",
+      "tags": [
+        "dev",
+        "free",
+        "hosting",
+        "directory",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Steve AI",
+      "description": "AI video creator from the Animaker team - turn text, scripts, prompts or audio into animated, live-action or generative videos. Free plan with limited credits; watermark-free HD exports need a paid plan. Claims GDPR and ISO 27001 compliance.",
+      "url": "https://www.steve.ai/",
+      "category": "video-gen",
+      "tags": [
+        "ai",
+        "video",
+        "animation",
+        "freemium"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Framer",
+      "description": "Website builder with an AI design agent - build on an editable canvas with built-in hosting, CMS, analytics and SEO, plus a template marketplace and MCP integration for Claude, Cursor and Codex. Free to start with paid plans for pro features.",
+      "url": "https://www.framer.com/",
+      "category": "website-builders",
+      "tags": [
+        "design",
+        "no-code",
+        "ai",
+        "freemium"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "OSIRIS",
+      "description": "Open-source browser OSINT dashboard with a 3D globe and RECON lookup tools",
+      "warning": "Open-source (MIT) browser OSINT dashboard — 3D globe with live flights, satellites, CCTV, quakes and markets, plus 21 RECON lookup tools. Anonymous operator, promotes a Solana/Pump.fun $OSIRIS token, one scanner rates the domain suspicious, and RECON lookups send your targets to the project's server. View-only use is fine; enter no sensitive targets.",
+      "url": "https://osirisai.live/",
+      "category": "public-knowledge",
+      "tags": [
+        "osint",
+        "dashboard",
+        "map",
+        "live",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Crucix",
+      "description": "Open-source (AGPL-3.0) intelligence terminal that merges 27+ live OSINT feeds - satellites, flights, fires, conflict, sanctions, markets - into one 3D dashboard. Try the public demo or self-host it. The maintainers state Crucix has no official token or coin; anything using its name is unaffiliated.",
+      "url": "https://www.crucix.live/",
+      "category": "public-knowledge",
+      "tags": [
+        "osint",
+        "dashboard",
+        "opensource",
+        "live",
+        "selfhosted"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "MiroFish",
+      "description": "Open-source multi-agent swarm-intelligence prediction engine (incubated by Shanda Group, built on CAMEL-AI's OASIS): upload news or reports and it simulates thousands of AI agents on social-platform environments to produce a prediction report. Self-hosted with your own LLM API. Official site is mirofish.ai; mirofish.homes, mirofish.my and mirofish.co.in are NOT official (per the project's FAQ).",
+      "url": "https://github.com/666ghj/MiroFish",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "agents",
+        "simulation",
+        "prediction",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Okara Influencer Agent",
+      "description": "PAID: Okara's AI agent that matches creators, negotiates rates, tracks deliverables and auto-pays - for X and LinkedIn campaigns only (Instagram, YouTube and TikTok listed as coming soon). $129/month plus 10% of campaign spend; free to start. Not suited to Instagram creator-rate work.",
+      "url": "https://okara.ai/agent/influencer",
+      "category": "ai-agents",
+      "tags": [
+        "ai",
+        "agents",
+        "marketing",
+        "influencer",
+        "paid"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "ai-agents",
+        "content"
+      ]
+    },
+    {
+      "name": "REA",
+      "description": "Open-source (MIT) toolkit that lets a coding agent (Claude Code, Codex, Cursor) reverse-engineer apps, native binaries, Electron apps and browser behaviour, with guides and case studies. Dual-use: analyse only software you own or are authorised to inspect. Setup runs an npx command, so review the setup plan before approving.",
+      "url": "https://rea.tools/",
+      "category": "security",
+      "tags": [
+        "security",
+        "reverse-engineering",
+        "ai",
+        "opensource",
+        "dev"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "OverTheWire: Bandit",
+      "description": "Free beginner wargame for learning the Linux command line and security basics over SSH - each level teaches a skill and reveals the password to the next. The standard starting point before OverTheWire's harder wargames.",
+      "url": "https://overthewire.org/wargames/bandit/",
+      "category": "security",
+      "tags": [
+        "security",
+        "linux",
+        "ctf",
+        "wargame",
+        "free",
+        "beginner"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "security",
+        "study"
+      ]
+    },
+    {
+      "name": "Linux Journey",
+      "description": "The original Linux Journey course (formerly linuxjourney.com, now maintained by LabEx) - free, open-source lessons from command-line basics through networking, DevOps and cybersecurity, with in-browser Linux terminal labs. No sign-up needed for the lessons.",
+      "url": "https://labex.io/linuxjourney",
+      "category": "study",
+      "tags": [
+        "study",
+        "linux",
+        "free",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "name": "Study With Cat",
+      "description": "Cozy Pomodoro study timer with an animated kitten, ambient sound, wallpapers and a task list; tasks and settings stay in your browser. Core timer is free; optional paid tiers (Rs 59 and Rs 99 per month via Razorpay) add extra cats, reports and shared rooms.",
+      "url": "https://studywithcat.online/",
+      "category": "self-improvement",
+      "tags": [
+        "study",
+        "pomodoro",
+        "productivity",
+        "free"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "self-improvement",
+        "study"
+      ]
+    },
+    {
+      "name": "Mental Models Daily",
+      "description": "365 mental models and cognitive biases explained in plain language with historical and business stories, a free daily model and a weekly podcast. Also sells books and a card deck. The site states its text is written with AI assistance and checked against published sources.",
+      "url": "https://www.mentalmodelsdaily.com/",
+      "category": "self-improvement",
+      "tags": [
+        "study",
+        "mental-models",
+        "psychology",
+        "podcast",
+        "freemium"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "self-improvement",
+        "study"
+      ]
+    },
+    {
+      "name": "Mental Models (Interactive Course)",
+      "description": "Free interactive course site by Alejandro Fernandez Camello - 77 courses and 598 lessons on mental models, from first principles to game theory, with worked examples and exercises across beginner to expert levels. MIT-licensed, no account needed.",
+      "url": "https://mental-models.alejandrofernandezcamello.me/",
+      "category": "self-improvement",
+      "tags": [
+        "study",
+        "mental-models",
+        "decision-making",
+        "free",
+        "opensource"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "self-improvement",
+        "study"
+      ]
+    },
+    {
+      "name": "Farnam Street: Mental Models",
+      "description": "Farnam Street's guide to about 100 mental models across general thinking, physics and biology, systems, math, economics, military strategy and human judgment - free to read. The wider site also sells membership and books.",
+      "url": "https://fs.blog/mental-models/",
+      "category": "self-improvement",
+      "tags": [
+        "study",
+        "mental-models",
+        "decision-making",
+        "reading"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "self-improvement",
+        "study"
+      ]
+    },
+    {
+      "name": "PriceMyReel",
+      "description": "Free Instagram sponsorship rate calculator for Indian creators - enter views, niche, city tier and engagement to get a Reel, Carousel or Story rate; YouTube and LinkedIn calculators too. No signup. Output is a heuristic (base around Rs 0.90 per view), not a market quote.",
+      "url": "https://pricemyreel.in/instagram-rate-calculator.html",
+      "category": "content",
+      "tags": [
+        "india",
+        "creator",
+        "instagram",
+        "calculator",
+        "free"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "content",
+        "india"
+      ]
+    },
+    {
+      "name": "CreatorIQ India Rate Guide",
+      "description": "Indian Instagram influencer rate guide for 2026 — rate ranges across 6 follower tiers and ~49 niches, generated by the site's own rate calculator. Figures differ noticeably from other India rate guides, so treat them as a ballpark. Affiliation with the US platform CreatorIQ.com is not confirmed.",
+      "url": "https://creatoriq.in/rates/india-guide",
+      "category": "content",
+      "tags": [
+        "india",
+        "creator",
+        "influencer",
+        "rates"
+      ],
+      "newUntil": "2026-12-30T00:00:00.000Z",
+      "categories": [
+        "content",
+        "india"
+      ]
+    },
+    {
+      "name": "Disboard",
+      "description": "Public directory of Discord servers - search by tag or category (gaming, programming, study, art and more) and join; owners can list and 'bump' their own server. Roughly 75,000 servers listed at last check, all user-submitted.",
+      "url": "https://disboard.org/",
+      "category": "social",
+      "tags": [
+        "discord",
+        "servers",
+        "communities",
+        "directory"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "warning": "Open listing site: anyone can list a server, and the homepage mixes in explicit 18+/NSFW servers. Vet a server before joining, never share personal details or click unknown links inside it, and respect age restrictions."
+    },
+    {
+      "name": "Muse.ai",
+      "description": "Video hosting platform with AI search inside your footage - find moments by spoken words, on-screen text, people or even abstract ideas like 'happy moment'. Also auto subtitles and transcripts, chapters, a browser screen recorder, an embeddable player, private-by-default videos, and paid 'Portals' for selling access. Free trial; paid plans for real use.",
+      "url": "https://muse.ai/",
+      "category": "content",
+      "tags": [
+        "video",
+        "hosting",
+        "ai-search",
+        "transcripts"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "content",
+        "study"
+      ]
+    },
+    {
+      "name": "GoDaddy India",
+      "description": "Large domain registrar - domain search and transfer, WHOIS lookup, hosting (shared, WordPress, VPS, Node.js), website builder with its Airo AI builder, business email, SSL and a logo maker. This is the India storefront with INR pricing. Headline offers such as a Rs 1 .com are first-year, multi-year-purchase promos, so check the renewal price before buying.",
+      "url": "https://www.godaddy.com/en-in",
+      "category": "website-builders",
+      "tags": [
+        "domains",
+        "hosting",
+        "website-builder",
+        "india"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "website-builders",
+        "india"
+      ]
+    },
+    {
+      "name": "Learn Anything",
+      "description": "Open-source 'map of knowledge': pick a topic (programming, machine learning, math, physics, psychology, finance and more) and get curated learning resources plus connected topics to explore next. Free to use; powered by gen.new.",
+      "url": "https://learn-anything.xyz/",
+      "category": "study",
+      "tags": [
+        "learning",
+        "topics",
+        "resources",
+        "open-source"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "study",
+        "research"
+      ]
+    },
+    {
+      "name": "NORA (the movie)",
+      "description": "Official site of NORA, an indie music-drama feature by first-time director Anna Campbell about a mother who gave up her music career, with an original soundtrack by Noah Harmon. It is a single film's promo page, not a streaming service; to watch it links to paid options (Veeps and Amazon).",
+      "url": "https://norathemovie.com/",
+      "category": "streaming",
+      "tags": [
+        "indie-film",
+        "music",
+        "paid",
+        "drama"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z"
+    },
+    {
+      "name": "Wattpad",
+      "description": "Huge reading-and-writing community: read serialised stories and fanfiction across romance, fantasy, horror, sci-fi and more, comment chapter by chapter, and publish your own work for reader feedback. Web plus iOS/Android apps. Mostly free, but some stories are paid, and mature stories labelled 18+ appear in the listings.",
+      "url": "https://www.wattpad.com/",
+      "category": "writing",
+      "tags": [
+        "stories",
+        "fanfiction",
+        "community",
+        "reading"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "writing",
+        "fun"
+      ]
+    },
+    {
+      "name": "Hugging Face",
+      "description": "The main hub for open AI: 2M+ models, 500k+ datasets and 1M+ apps ('Spaces', many free to try in the browser), plus the Transformers and Diffusers libraries, HuggingChat, docs and free courses. Free to browse and host public work; GPU compute and enterprise plans are paid. Anyone can upload, so check licences and avoid running untrusted model code (prefer safetensors weights).",
+      "url": "https://huggingface.co/",
+      "category": "ai-directories",
+      "tags": [
+        "models",
+        "datasets",
+        "spaces",
+        "open-source",
+        "ml"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "ai-directories",
+        "dev"
+      ]
+    },
+    {
+      "name": "Reelipse",
+      "description": "Free movie, TV and anime discovery guide (data from TMDB, streaming availability from JustWatch): trending, in-cinemas and coming-soon lists, a one-word verdict from viewer ratings, post-credit-scene answers, where to stream in your country, 'movies like this', franchise watch orders and AI pickers (mood match, blend, pick-for-me). Covers Hollywood, Bollywood, South Indian, Korean and anime. No account needed. It is a guide, not a streaming site.",
+      "url": "https://reelipse.com/",
+      "category": "streaming",
+      "tags": [
+        "movies",
+        "tv",
+        "anime",
+        "where-to-watch",
+        "recommendations"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z"
+    },
+    {
+      "name": "OpenJarvis",
+      "description": "Open-source (Apache-2.0) framework, hosted on a Stanford domain, for personal AI that runs on your own hardware with cloud APIs optional. It picks a local model and engine for your machine (Ollama, vLLM, llama.cpp; Apple Silicon, NVIDIA, AMD), runs agents with tools, memory and MCP, and serves an OpenAI-compatible local API. Desktop apps for Mac, Linux and Windows. The quick install is a curl-pipe-to-bash script, so read it before running.",
+      "url": "https://openjarvis.stanford.edu/",
+      "category": "ai-agents",
+      "tags": [
+        "local-ai",
+        "agents",
+        "open-source",
+        "self-hosted",
+        "mcp"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "ai-agents",
+        "dev"
+      ]
+    },
+    {
+      "name": "ScaleReach",
+      "description": "AI clip maker: paste a YouTube, Twitch, Kick, Drive, Dropbox or Loom link (or upload a file) and it finds the best moments, cuts 9:16 clips with captions and face-tracking reframe, scores 'virality', and can schedule posts to TikTok, Reels, Shorts, X and LinkedIn. Has an MCP server for Claude and Cursor. Free plan gives 100 minutes with a watermark; paid plans start around $12.50-18 a month per its site. Only clip videos you own or have rights to.",
+      "url": "https://www.scalereach.ai/",
+      "category": "content",
+      "tags": [
+        "clips",
+        "shorts",
+        "captions",
+        "video",
+        "scheduler"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "content",
+        "video-gen"
+      ]
+    },
+    {
+      "name": "Awesome Quant",
+      "description": "Curated list of roughly 750 libraries, packages and resources for quantitative finance (30k+ GitHub stars): numerical libraries, pricing, indicators, backtesting, portfolio and risk, factor analysis, market data, plus books and training. A searchable web version with stars and last-update columns lives at wilsonfreitas.github.io/awesome-quant. It is a link list: quality varies and many entries are tiny or abandoned, so check activity and licences.",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "category": "finance",
+      "tags": [
+        "quant",
+        "awesome-list",
+        "backtesting",
+        "python",
+        "trading"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "finance",
+        "dev"
+      ]
+    },
+    {
+      "name": "Computational Finance Course",
+      "description": "Free 14-lecture university course (BSD-3 licence) by L.A. Grzelak with slides, Python code and Q&A: asset classes, option pricing, implied volatility, jump and stochastic-volatility models (Heston, Bates), Fourier pricing, Monte Carlo and exotic derivatives. Lectures are on YouTube (ComputationsInFinance); it follows the Oosterlee-Grzelak book. Assumes solid maths and some Python.",
+      "url": "https://github.com/LechGrzelak/Computational-Finance-Course",
+      "category": "finance",
+      "tags": [
+        "course",
+        "options",
+        "monte-carlo",
+        "heston",
+        "python"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "finance",
+        "study"
+      ]
+    },
+    {
+      "name": "Financial Models & Numerical Methods",
+      "description": "20+ free Jupyter notebooks with runnable Python on quant topics beginner material skips: Black-Scholes numerics, SDE simulation, Fourier/FFT pricing, Heston, Levy processes, PDE and PIDE methods, American and exotic options, volatility-smile calibration, Kalman filters, Ornstein-Uhlenbeck and mean-variance optimisation. Not for absolute beginners. AGPL-3.0, with conda and Docker setup.",
+      "url": "https://github.com/cantaro86/Financial-Models-Numerical-Methods",
+      "category": "finance",
+      "tags": [
+        "notebooks",
+        "python",
+        "option-pricing",
+        "kalman-filter",
+        "pde"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "finance",
+        "study"
+      ]
+    },
+    {
+      "name": "DayTrading.com: Numerical Methods in Finance",
+      "description": "Plain-English overview of 27+ numerical methods in finance - Monte Carlo, finite differences, binomial trees, least-squares Monte Carlo, optimisation, GARCH, PCA, copulas, VaR/CVaR, extreme value theory and more - each with a short note on where it is used. Good as a map of the field; shallow on the maths and has no code.",
+      "url": "https://www.daytrading.com/numerical-methods-finance",
+      "category": "finance",
+      "tags": [
+        "numerical-methods",
+        "primer",
+        "monte-carlo",
+        "risk"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "finance",
+        "study"
+      ],
+      "warning": "Published by an affiliate-funded broker-review site that may earn commission on broker sign-ups. Use the article as a primer and ignore the broker promotions around it."
+    },
+    {
+      "name": "OrderBlock",
+      "url": "https://order-block.com/",
+      "category": "finance",
+      "description": "Paid web dashboard for Indian F&O traders: scans 200+ F&O stocks every minute during market hours (9:15-15:30 IST), ranks the strongest bullish and bearish names, and marks order-block zones, liquidity levels, support and resistance on charts, plus a sector view, trading journal, learning videos and community. Works in the browser on phone or desktop; sign-in with Google. About Rs 7,999 for 12 months per its site, and I found no free tier.",
+      "tags": [
+        "india",
+        "f&o",
+        "order-blocks",
+        "liquidity",
+        "trading-tool",
+        "paid"
+      ],
+      "newUntil": "2027-01-03T00:00:00.000Z",
+      "categories": [
+        "finance",
+        "india"
+      ],
+      "warning": "Paid trading-analytics product; its site shows only self-published testimonials and 'daily profit' marketing, and I could not find a SEBI registration stated on the homepage. It says it is not investment advice. Equity derivatives carry a high risk of loss, and SEBI's own studies found most retail F&O traders lose money, so treat it as a screener, not an edge."
+    }
+  ]
+}
