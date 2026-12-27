@@ -1,0 +1,1 @@
+Replace index.html in your existing GitHub Pages repository. Keep your existing pfp.jpg in the same directory. Project graphics are typographic placeholders, not official logos. No build step or dependencies.
