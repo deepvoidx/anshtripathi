@@ -188,8 +188,8 @@ dialog.reel{width:min(400px,94vw)}
   .metrics strong{display:block}
   .metrics p{font-size:clamp(12px,3.2vw,13px)}
   .metrics + .desc{
-    width:100%;max-width:none;align-self:stretch;text-align:justify;
-    text-align-last:left;text-wrap:pretty;font-size:16px;line-height:1.6
+    width:100%;max-width:none;align-self:stretch;text-align:left;
+    word-spacing:normal;text-wrap:pretty;font-size:16px;line-height:1.6
   }
   .method{grid-template-columns:1fr 1fr}
   figure{display:block}figure .frame{min-height:220px}figure img{object-position:50% 31%}
